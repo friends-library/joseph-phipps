@@ -1,4 +1,4 @@
-== Forward
+== Foreword
 
 In 1767,
 a book was published by Samuel Newton advancing many
@@ -22,7 +22,7 @@ Because much of Phipps`' original publication was written in
 the form of a point-by-point rebuttal of Newton`'s criticisms,
 I have taken significant liberties in editing and organizing the material so
 that his arguments are presented smoothly and clearly to the modern reader.
-The unedited version is available in [.book-title]#Friend`'s Library,# volume 10.
+The unedited version is available in [.book-title]#Friends`' Library,# volume 10.
 
 [.signed-section-signature]
 Jason Henderson
